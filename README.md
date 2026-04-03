@@ -1,72 +1,40 @@
-# 📚 API de Gestión de Libros
+# 📚 biblioteca-api
 
-## 🧾 Descripción
-
-Este proyecto consiste en el desarrollo de una API REST para la gestión de libros utilizando Spring Boot. Permite realizar operaciones CRUD sobre una base de datos en memoria H2.
-
----
-
-## ⚙️ Tecnologías utilizadas
-
-* Java
-* Spring Boot
-* Spring Data JPA
-* H2 Database
-* IntelliJ IDEA
+API REST desarrollada con Spring Boot para la gestión de un catálogo de libros.
+Implementa arquitectura en capas, uso de DTOs, manejo global de errores y documentación con Swagger.
 
 ---
 
-## 🚀 Ejecución del proyecto
 
-1. Abrir el proyecto en IntelliJ IDEA
-2. Ejecutar la clase principal
-3. Acceder a:
-   http://localhost:8080/api/libros
 
----
+## 📸 Capturas de pantalla
 
-## 📡 Endpoints principales
+### 🔹 Swagger UI
 
-| Método | Endpoint                   | Descripción    |
-| ------ | -------------------------- | -------------- |
-| GET    | /api/libros                | Listar libros  |
-| POST   | /api/libros                | Crear libro    |
-| DELETE | /api/libros/{id}           | Eliminar libro |
-| GET    | /api/libros/buscar?q=texto | Buscar libro   |
+![Swagger](img/SWAGGERUI.png)
 
 ---
 
-## 🧪 Evidencias
+### 🔹 POST exitoso
 
-### ✔ 1. Creación de libro (POST)
-
-📸 Evidencia:
-![Captura POST](img/CAP1.png)
+![POST](img/POST.png)
 
 ---
 
-### ✔ 2. Listado de libros (GET)
+### 🔹 Error de validación
 
-📸 Evidencia:
-![Captura POST](img/CAP2.png)
-
+![Error](img/TITULO%20NO%20VALIDP.png)
 
 ---
 
-### ✔ 3. Eliminación de libro (DELETE)
+### 🔹 GET 404
 
-  ![Captura POST](img/DELETE.png)
-
----
-
-### ✔ 4. Base de datos H2
-
-La consola H2 permite visualizar la tabla **LIBROS** con los registros creados.
-
-📍 URL: http://localhost:8080/h2-console
-
-📸 Evidencia:
-![Captura POST](img/H2.png)
+![404](img/NO%20ENCONTRADO%20GET.png)
 
 ---
 
+### 🔹 Listado de libros
+
+![GET](img/GET.png)
+
+---
