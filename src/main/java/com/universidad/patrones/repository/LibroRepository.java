@@ -9,13 +9,16 @@ import java.util.List;
 public interface LibroRepository extends JpaRepository<Libro, Long> {
     // Método derivado del nombre — Spring genera el SQL automáticamente
     List<Libro> findByAutorIgnoreCase(String autor);
+
     List<Libro> findByCategoria(String categoria);
+
     boolean existsByIsbn(String isbn);
+
     // Consulta JPQL personalizada
     @Query("SELECT l FROM Libro l WHERE l.titulo LIKE %:palabra%")
     List<Libro> buscarPorPalabra(@Param("palabra") String palabra);
-    List<Libro> findByTituloContainingIgnoreCase(String titulo);
 
+    List<Libro> findByTituloContainingIgnoreCase(String titulo);
 
 
 }
